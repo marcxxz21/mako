@@ -1,0 +1,20 @@
+# request<TAB>text<TAB>phrases to keep, split by ;
+make this more polite	Send me the file now. I need it before 3pm.	file;3
+make it polite	You forgot to update the dashboard again.	dashboard
+make this professional	hey the pipeline broke again lol, fixing it now, should be ok by 5	pipeline;5
+more formal please	cant make it to the 2pm call, something came up. can we do thursday?	2;thursday
+make this casual	I would like to request your assistance in reviewing the attached document at your earliest convenience.	review|take a look|check
+make it shorter	I just wanted to reach out to let you know that, after a lot of discussion, we have basically decided that the launch will be moved from March 14 to March 21.	14;21
+make this sound more confident	I think maybe we could possibly try using Terraform for this, if that's okay.	terraform
+make this more polite	pa-send ng file, kailangan ko na bago mag 3pm	file;3;kailangan
+gawin mong mas formal	uy di pa tapos yung report, bukas na lang ha	report;bukas;tapos
+make this polite	Can you write the email to the client? They asked for it twice.	email;client;?
+make it nicer	No, we can't add that feature. It is out of scope and costs 40,000 pesos.	scope;40,000
+make this friendly	The meeting is moved to 10:30 AM in Room 4.	10:30;4
+# written after the prompts were chosen
+make this more polite	bakit wala pa yung update? kahapon ko pa hinihintay	update;kahapon
+make this professional	uy ok na yung server, nag restart lang ako kanina	server;kanina
+make this casual	Magandang umaga po. Ipapadala ko po ang report bukas ng 9am.	report;bukas;9
+make this shorter	hi po, sorry sa abala, tanong ko lang po kung pwede ba natin i-move yung demo sa Friday kasi may conflict ako	demo;friday
+make this more polite	Why is this still not done? You said it would be ready on Monday.	monday
+make this professional	yo can u check the numbers in row 14, they look super off	row 14

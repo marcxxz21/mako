@@ -1,0 +1,22 @@
+# number of tasks<TAB>text<TAB>phrases to find, split by ;
+3	Ben will send the budget by Friday. Ana needs to fix the login bug. We also have to book the venue. Last week's demo went well.	budget;friday;login;venue
+0	The demo went well and everyone liked the new design. Sales were up 5% this quarter.	
+1	I already deployed the fix and updated the docs. Can you please review PR 42 before Monday?	42;monday
+2	Tapos na yung slides. Kailangan mo pa i-send yung report kay lead bukas, tapos i-update yung dashboard.	report;dashboard
+3	hi team! reminders: 1) submit timesheets by 5pm 2) back up your laptops 3) fill in the survey. thanks!	timesheet;5;back up;survey
+1	We decided to use Postgres instead of MySQL. Someone still has to migrate the old tables.	migrate|migrat
+3	Finance agreed to the new job but wants the old report kept running until the end of January. The data team must have the new job ready for testing on 2 December. Nobody owns the alerting yet, so we need to assign someone.	december;alert
+0	Thanks for lunch yesterday, it was fun!	
+# written after the prompts were chosen
+2	Kulang pa yung data from Cebu. Marco will follow up with them tomorrow. Paki-update na rin ng tracker before Friday.	cebu|follow up;tracker
+0	The server was down for two hours on Monday but it is fixed now. No customer data was lost.	
+2	Hi, thanks for the call! As discussed, I'll share the pricing sheet by Wednesday, and you'll confirm the number of users.	pricing;wednesday;confirm
+1	Reminder that the office is closed on December 25. Please log your leaves in the HR portal by December 18.	leave;18
+# written after the sentence-by-sentence change
+2	Nag-meeting kami kanina. Si Joy na bahala sa deck, tapos ako na mag-email sa client by Thursday.	deck;email;thursday
+1	The vendor increased prices by 8% and the team was not happy about it. Let's compare two other vendors next week.	vendors;next week
+0	Q3 revenue was 4.2M, up from 3.9M. Churn stayed flat. The new onboarding flow launched in August.	
+3	Action items: update the README, fix the failing test in the loader, and ask Leo about access to the bucket.	readme;test;leo
+# written after the verb check
+2	Leo needs to renew the domain before January 5. I can't join the standup tomorrow. Kindly send me the invoice copy.	domain;january 5;invoice
+1	We talked about hiring but nothing is final. Remind me to call the bank on Tuesday.	bank;tuesday

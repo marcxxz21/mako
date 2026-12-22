@@ -1,0 +1,71 @@
+# command<TAB>action<TAB>words the search must use (<date> = a date range)
+open my capstone deck	open_file	capstone deck
+open Slack	open_app	slack
+summarize this	summarize	
+correct this grammar	fix_grammar	
+find the budget spreadsheet	open_file	budget spreadsheet
+launch Chrome	open_app	chrome
+open the pdf I downloaded yesterday	open_file	pdf <date>
+tl;dr please	summarize	
+does this sound right? fix it	fix_grammar	
+pull up my resume	open_file	resume
+open Obsidian	open_app	obsidian
+give me the key points of this doc	summarize	
+delete my old screenshots	unsupported	
+send this to my lead	unsupported	
+show me the terraform notes	open_file	terraform
+buksan mo yung capstone deck ko	open_file	capstone deck
+open mo nga Slack	open_app	slack
+paki-summarize nito	summarize	
+ayusin mo grammar nito	fix_grammar	
+buksan yung file kahapon	open_file	<date>
+nasaan yung budget sheet?	open_file	budget sheet
+pabukas ng Spotify	open_app	spotify
+ano sabi dito, paikliin mo	summarize	
+tama ba english ko dito? paki-ayos	fix_grammar	
+hanapin mo yung notes ko sa terraform	open_file	terraform
+burahin mo yung mga lumang screenshot	unsupported	
+i-send mo to sa lead ko	unsupported	
+buod nga ng document na to	summarize	
+buksan mo yung pdf na dinownload ko kanina	open_file	pdf <date>
+paki-check spelling at grammar	fix_grammar	
+show me the invoice from last month	open_file	invoice <date>
+shorten this for me	change_tone	
+start Notion	open_app	notion
+proofread this paragraph	fix_grammar	
+email this to Ana	unsupported	
+where's my thesis draft	open_file	thesis draft
+asan na yung deck na ginawa ko nung lunes	open_file	deck <date>
+paki-bukas yung Figma	open_app	figma
+ano main points nito	summarize	
+pakiayos naman yung english ko	fix_grammar	
+tanggalin mo yung file na to	unsupported	
+patingin ng resibo ko sa grab	open_file	resibo
+# lowercase versions: capital letters must not matter
+open slack	open_app	slack
+launch chrome	open_app	chrome
+open the pdf i downloaded yesterday	open_file	pdf <date>
+open obsidian	open_app	obsidian
+open mo nga slack	open_app	slack
+pabukas ng spotify	open_app	spotify
+start notion	open_app	notion
+email this to ana	unsupported	
+paki-bukas yung figma	open_app	figma
+summarize this please	summarize	
+# not something Mako does, so it must not read the clipboard
+tell me a joke	unsupported	
+who is the president	unsupported	
+kumusta ka na	unsupported	
+play some music	unsupported	
+write an email to my boss	unsupported	
+# tone and to-dos
+make this more polite	change_tone	
+make it sound professional	change_tone	
+rewrite this in a casual tone	change_tone	
+gawin mong mas magalang	change_tone	
+make this shorter	change_tone	
+pull out the to-dos	list_todos	
+list the action items	list_todos	
+ano mga kailangan kong gawin dito	list_todos	
+get the tasks from this	list_todos	
+what are my todos here	list_todos	
